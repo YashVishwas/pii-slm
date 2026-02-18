@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Model files and checkpoints (large files)
+*.safetensors
+*.pt
+*.pth
+*.bin
+checkpoint-*/
+*.ckpt
+*.h5
+*.pkl
+*.pickle
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Data files (if you have any)
+data/
+datasets/
+*.csv
+*.json.gz
+*.parquet
+
+# Training outputs
+runs/
+outputs/
+wandb/
+
